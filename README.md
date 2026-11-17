@@ -117,7 +117,7 @@ database.default.database = panel_mvc
 database.default.username = root
 database.default.password =
 database.default.DBDriver = MySQLi
-database.default.port = 3306
+database.default.port = 3308
 ```
 5. Crear base de datos
 
